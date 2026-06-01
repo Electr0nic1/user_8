@@ -1,0 +1,61 @@
+﻿<Window x:Class="user_8.OrderWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:user_8"
+        mc:Ignorable="d"
+        Title="Список заказов" Height="450" Width="800"
+        Icon="/Resources/icon.ico"
+        WindowState="Maximized">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="60"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Grid Grid.Row="0">
+            <TextBlock Text="Список заказов" FontSize="24" FontWeight="Bold" Margin="20,10,0,10" VerticalAlignment="Center"/>
+            <StackPanel HorizontalAlignment="Right" VerticalAlignment="Center" Orientation="Horizontal">
+                <Button Content="Добавить заказ" Width="100" Height="30" Margin="20,10,0,10" VerticalAlignment="Center" Name="AddOrderButton" Click="AddOrderButton_Click"/>
+                <Button Content="Назад" Width="100" Height="30" Margin="20,10,0,10" VerticalAlignment="Center" Click="BackButton_Click" />
+            </StackPanel>
+        </Grid>
+        <ListBox Grid.Row="1" Name="OrderListBox" ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+             HorizontalContentAlignment="Stretch"
+             SelectionChanged="OrderListBox_SelectionChanged">
+            <ListBox.ItemTemplate>
+                <DataTemplate>
+                    <Border BorderThickness="1"
+                        BorderBrush="Black">
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="200"/>
+                            </Grid.ColumnDefinitions>
+                            <Border
+                            Grid.Column="0" Padding="10"
+                            BorderThickness="1"
+                            BorderBrush="Black"
+                            Margin="10">
+                                <StackPanel>
+                                    <TextBlock Text="{Binding Articles}" FontSize="16" FontWeight="Bold"/>
+                                    <TextBlock Text="{Binding Status.Title}" FontSize="16" FontWeight="Bold"/>
+                                    <TextBlock Text="{Binding Delivery.FullAddress}" FontSize="16" FontWeight="Bold"/>
+                                    <TextBlock Text="{Binding DateOrder}" FontSize="16" FontWeight="Bold"/>
+                                </StackPanel>
+                            </Border>
+                            <Border Name="DiscountBorder"
+                                Grid.Column="1"
+                                Padding="10"
+                                BorderThickness="2"
+                                BorderBrush="Black"
+                                Margin="10">
+                                <TextBlock Text="{Binding DateDelivery}" FontSize="16" FontWeight="Bold"/>
+                            </Border>
+                        </Grid>
+                    </Border>
+                </DataTemplate>
+            </ListBox.ItemTemplate>
+        </ListBox>
+    </Grid>
+</Window>

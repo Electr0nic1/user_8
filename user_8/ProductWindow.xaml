@@ -1,0 +1,139 @@
+﻿<Window x:Class="user_8.ProductWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:user_8"
+        mc:Ignorable="d"
+        Title="Список игрушек" Height="450" Width="800"
+        Icon="/Resources/icon.ico"
+        WindowState="Maximized">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="60"/>
+            <RowDefinition Height="80"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Grid Grid.Row="0">
+            <TextBlock Text="Список игрушек" FontSize="24" FontWeight="Bold" Margin="20,10,0,10" VerticalAlignment="Center"/>
+            <StackPanel HorizontalAlignment="Right" VerticalAlignment="Center" Orientation="Horizontal">
+                <TextBlock Name="FullName" Margin="20,10,0,10" VerticalAlignment="Center"/>
+                <Button Content="Выйти" Width="100" Height="30" Margin="20,10,0,10" VerticalAlignment="Center" Click="ExitButton_Click" />
+            </StackPanel>
+        </Grid>
+        <Grid Grid.Row="1">
+            <StackPanel HorizontalAlignment="Right" VerticalAlignment="Center" Orientation="Horizontal">
+                <Button Content="Заказы" Width="100" Height="30" Margin="20,10,0,10" VerticalAlignment="Center" Name="OrderButton" Click="OrderButton_Click"/>
+                <Button Content="Добавить товар" Width="100" Height="30" Margin="20,10,0,10" VerticalAlignment="Center" Name="AddProductButton" Click="AddProductButton_Click"/>
+            </StackPanel>
+
+        </Grid>
+        <ListBox Grid.Row="2" Name="ProductListBox" ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+                 HorizontalContentAlignment="Stretch"
+                 SelectionChanged="ProductListBox_SelectionChanged"> 
+            <ListBox.ItemTemplate>
+                <DataTemplate>
+                    <Border BorderThickness="1"
+                            BorderBrush="Black">
+                        
+                    
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="200"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="200"/>
+                        </Grid.ColumnDefinitions>
+                        <Border Grid.Column="0" Padding="10"
+                                BorderThickness="2"
+                                BorderBrush="Black"
+                                Margin="10">
+                            <Image Stretch="UniformToFill">
+                                <Image.Source>
+                                    <Binding Path="Image">
+                                        <Binding.TargetNullValue>
+                                            <BitmapImage UriSource="/Resources/picture.png"/>
+                                        </Binding.TargetNullValue>
+                                    </Binding>
+                                </Image.Source>
+                            </Image>
+                        </Border>
+                            <Border Name="ProductBorder"
+                            Grid.Column="1" Padding="10"
+                                BorderThickness="1"
+                                BorderBrush="Black"
+                                Margin="10">
+                            <StackPanel>
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock Text="{Binding Category.Title}" FontSize="16" FontWeight="Bold"/>
+                                    <TextBlock Text="|" FontSize="16" FontWeight="Bold"/>
+                                    <TextBlock Text="{Binding Title}" FontSize="16" FontWeight="Bold"/>
+
+                                </StackPanel>
+                                <TextBlock  FontSize="16">
+                                    <Run Text="Описание: "/>
+                                    <Run Text="{Binding Description}"/>
+                                </TextBlock>
+                                <TextBlock  FontSize="16">
+                                    <Run Text="Производитель: "/>
+                                    <Run Text="{Binding Manufacturer.Title}"/>
+                                </TextBlock>
+                                <TextBlock  FontSize="16">
+                                    <Run Text="Поставщик: "/>
+                                    <Run Text="{Binding Supply.Title}"/>
+                                </TextBlock>
+                                <TextBlock  FontSize="16">
+                                    <Run Text="Цена: "/>
+                                    <Run Name="OldPriceRun" Text="{Binding Price}"/>
+                                    <Run Text=" "/>
+                                    <Run Name="NewPriceRun" Text="{Binding FinalPrice, Mode=OneWay}"/>
+                                </TextBlock>
+                                <TextBlock  FontSize="16">
+                                    <Run Text="Единица измерения: "/>
+                                    <Run Text="{Binding Unit}"/>
+                                </TextBlock>
+                                <TextBlock  FontSize="14">
+                                    <Run Text="Количество на складе: "/>
+                                    <Run Text="{Binding Quantity}"/>
+                                </TextBlock>
+                            </StackPanel>
+                        </Border>
+                            <Border Name="DiscountBorder"
+                            Grid.Column="2"
+                            Padding="10"
+                            BorderThickness="2"
+                            BorderBrush="Black"
+                              Margin="10">
+                            <TextBlock>
+                                <Run Text="Действующая скидка: "/>
+                                <Run Text="{Binding Discount}"/>
+                            </TextBlock>
+                        </Border>
+                    </Grid>
+                    </Border>
+
+                    <DataTemplate.Triggers>
+                        <DataTrigger Binding="{Binding isHighDiscount}"  Value="True">
+                            <Setter TargetName="DiscountBorder" Property="Background" Value="#FFDEAD"/>
+                        </DataTrigger>
+
+                        <DataTrigger Binding="{Binding IsOutStock}" Value="True">
+                            <Setter TargetName="ProductBorder" Property="Background" Value="LightBlue" />
+                        </DataTrigger>
+
+                        <DataTrigger Binding="{Binding HasDiscount}" Value="True">
+                            <Setter TargetName="OldPriceRun" Property="Foreground" Value="red" />
+                            <Setter TargetName="OldPriceRun" Property="TextDecorations" Value="Strikethrough" />
+                        </DataTrigger>
+
+                        <DataTrigger Binding="{Binding HasDiscount}" Value="False">
+                            <Setter TargetName="NewPriceRun" Property="Text" Value="" />
+                        </DataTrigger>
+                    </DataTemplate.Triggers>
+                    
+                </DataTemplate>
+            </ListBox.ItemTemplate>
+        </ListBox>
+        
+            
+    </Grid>
+</Window>

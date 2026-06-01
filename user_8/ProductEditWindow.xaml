@@ -1,0 +1,58 @@
+﻿<Window x:Class="user_8.ProductEditWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:user_8"
+        mc:Ignorable="d"
+        Title="Добавление товара" Height="450" Width="800"
+        Icon="/Resources/icon.ico"
+        WindowStartupLocation="CenterScreen">
+    <ScrollViewer>
+        <StackPanel>
+            <TextBlock Name="TitleTextBlock" FontSize="24" FontWeight="Bold" Margin="0,20,0,20" HorizontalAlignment="Center"/>
+            <Image Name="ProductImage" Width="200" Height="200" Margin="0,20,0,20" HorizontalAlignment="Center" Source="/Resources/picture.png"/>
+
+            <TextBlock Name="IdTextBlock">
+                <Run Text="Id: "/>
+                <Run Name="ProductId"/>
+            </TextBlock>
+
+            <TextBlock Text="Название товара"/>
+            <TextBox Name="TitleTextBox" ToolTip="Введите название товара"/>
+
+            <TextBlock Text="Артикул"/>
+            <TextBox Name="ArticleTextBox" ToolTip="Введите артикул товара"/>
+
+            <TextBlock Text="Описание"/>
+            <TextBox Name="DescriptionTextBox" ToolTip="Введите описание товара"/>
+
+            <TextBlock Text="Категория"/>
+            <ComboBox Name="CategoryComboBox" DisplayMemberPath="Title" SelectedValuePath="Id"/>
+
+            <TextBlock Text="Производитель"/>
+            <ComboBox Name="ManufacturerComboBox" DisplayMemberPath="Title" SelectedValuePath="Id"/>
+
+            <TextBlock Text="Поставщик"/>
+            <ComboBox Name="SupplierComboBox"  DisplayMemberPath="Title" SelectedValuePath="Id"/>
+
+            <TextBlock Text="Цена"/>
+            <TextBox Name="PriceTextBox"/>
+
+            <TextBlock Text="Единица измерения"/>
+            <TextBox Name="UoMTextBox"/>
+
+            <TextBlock Text="Количество на складе"/>
+            <TextBox Name="QuantityTextBox"/>
+
+            <TextBlock Text="Скидка"/>
+            <TextBox Name="DiscountTextBox"/>
+
+            <StackPanel Orientation="Horizontal">
+                <Button Name="SaveButton" Content="Сохранить" Click="SaveButton_Click"/>
+                <Button Name="DeleteButton" Content="Удалить" Click="DeleteButton_Click"/> 
+                <Button Name="BackButton" Content="Назад" Click="BackButton_Click"/> 
+            </StackPanel>
+        </StackPanel>
+    </ScrollViewer>
+</Window>
