@@ -58,7 +58,6 @@ namespace user_8
             using (User8Context ctx = new User8Context())
             {
                 return ctx.Orders
-                    .Include(o => o.User)
                     .Include(o => o.OrderProducts)
                     .Include(o => o.Delivery)
                     .Include(o => o.Status)

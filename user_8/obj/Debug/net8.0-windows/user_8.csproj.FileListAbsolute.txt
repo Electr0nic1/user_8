@@ -110,3 +110,4 @@ D:\projects\college_new\demo_exam\user_8\user_8\obj\Debug\net8.0-windows\OrderEd
 D:\projects\college_new\demo_exam\user_8\user_8\obj\Debug\net8.0-windows\OrderWindow.g.cs
 D:\projects\college_new\demo_exam\user_8\user_8\obj\Debug\net8.0-windows\OrderEditWindow.baml
 D:\projects\college_new\demo_exam\user_8\user_8\obj\Debug\net8.0-windows\OrderWindow.baml
+D:\projects\college_new\demo_exam\user_8\user_8\obj\Debug\net8.0-windows\user_8.sourcelink.json

@@ -90,7 +90,7 @@ namespace user_8
         private void OrderButton_Click(object sender, RoutedEventArgs e)
         {
             OrderWindow window = new OrderWindow(currentUser);
-            window.Show();
+            window.ShowDialog();
         }
 
 

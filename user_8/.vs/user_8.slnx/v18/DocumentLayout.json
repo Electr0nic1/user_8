@@ -3,48 +3,72 @@
   "WorkspaceRootPath": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|d:\\projects\\college_new\\demo_exam\\user_8\\user_8\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|d:\\projects\\college_new\\demo_exam\\user_8\\user_8\\user8context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|solutionrelative:user8context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|d:\\projects\\college_new\\demo_exam\\user_8\\user_8\\dbcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|solutionrelative:dbcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|d:\\projects\\college_new\\demo_exam\\user_8\\user_8\\ordereditwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|solutionrelative:ordereditwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|d:\\projects\\college_new\\demo_exam\\user_8\\user_8\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|solutionrelative:order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|d:\\projects\\college_new\\demo_exam\\user_8\\user_8\\ordereditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|solutionrelative:ordereditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|d:\\projects\\college_new\\demo_exam\\user_8\\user_8\\orderwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|solutionrelative:orderwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|d:\\projects\\college_new\\demo_exam\\user_8\\user_8\\orderwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|solutionrelative:orderwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|d:\\projects\\college_new\\demo_exam\\user_8\\user_8\\productwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|solutionrelative:productwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|d:\\projects\\college_new\\demo_exam\\user_8\\user_8\\producteditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|solutionrelative:producteditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|d:\\projects\\college_new\\demo_exam\\user_8\\user_8\\producteditwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|solutionrelative:producteditwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|d:\\projects\\college_new\\demo_exam\\user_8\\user_8\\ordereditwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|solutionrelative:ordereditwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|d:\\projects\\college_new\\demo_exam\\user_8\\user_8\\orderwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|solutionrelative:orderwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|d:\\projects\\college_new\\demo_exam\\user_8\\user_8\\productwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|solutionrelative:productwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|d:\\projects\\college_new\\demo_exam\\user_8\\user_8\\productwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|solutionrelative:productwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|d:\\projects\\college_new\\demo_exam\\user_8\\user_8\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|solutionrelative:product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|d:\\projects\\college_new\\demo_exam\\user_8\\user_8\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|solutionrelative:role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|d:\\projects\\college_new\\demo_exam\\user_8\\user_8\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|d:\\projects\\college_new\\demo_exam\\user_8\\user_8\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|solutionrelative:status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|d:\\projects\\college_new\\demo_exam\\user_8\\user_8\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|solutionrelative:supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|d:\\projects\\college_new\\demo_exam\\user_8\\user_8\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|solutionrelative:user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|d:\\projects\\college_new\\demo_exam\\user_8\\user_8\\producteditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|solutionrelative:producteditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|d:\\projects\\college_new\\demo_exam\\user_8\\user_8\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|solutionrelative:product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|d:\\projects\\college_new\\demo_exam\\user_8\\user_8\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
@@ -53,14 +77,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|d:\\projects\\college_new\\demo_exam\\user_8\\user_8\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|d:\\projects\\college_new\\demo_exam\\user_8\\user_8\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|solutionrelative:order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|d:\\projects\\college_new\\demo_exam\\user_8\\user_8\\user8context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{49534C10-9D6A-79F8-19B4-600B5C706A5D}|user_8.csproj|solutionrelative:user8context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -70,11 +86,50 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 14,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 12,
+              "Title": "Status.cs",
+              "DocumentMoniker": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\Status.cs",
+              "RelativeDocumentMoniker": "Status.cs",
+              "ToolTip": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\Status.cs",
+              "RelativeToolTip": "Status.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T19:01:24.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Supplier.cs",
+              "DocumentMoniker": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\Supplier.cs",
+              "RelativeDocumentMoniker": "Supplier.cs",
+              "ToolTip": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\Supplier.cs",
+              "RelativeToolTip": "Supplier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T19:01:23.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\User.cs",
+              "RelativeDocumentMoniker": "User.cs",
+              "ToolTip": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\User.cs",
+              "RelativeToolTip": "User.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T19:01:21.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
               "Title": "Product.cs",
               "DocumentMoniker": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\Product.cs",
               "RelativeDocumentMoniker": "Product.cs",
@@ -82,12 +137,11 @@
               "RelativeToolTip": "Product.cs",
               "ViewState": "AgIAAC0AAAAAAAAAAAAiwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T16:56:29.466Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T16:56:29.466Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 10,
               "Title": "ProductWindow.xaml",
               "DocumentMoniker": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\ProductWindow.xaml",
               "RelativeDocumentMoniker": "ProductWindow.xaml",
@@ -99,32 +153,57 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 3,
               "Title": "Order.cs",
               "DocumentMoniker": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\Order.cs",
               "RelativeDocumentMoniker": "Order.cs",
               "ToolTip": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\Order.cs",
               "RelativeToolTip": "Order.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAowCIAAAAVAAAAAAAAAA==",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowCMAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-01T16:18:56.844Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 17,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\MainWindow.xaml",
               "RelativeDocumentMoniker": "MainWindow.xaml",
               "ToolTip": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\MainWindow.xaml",
               "RelativeToolTip": "MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-06-01T16:12:46.889Z",
+              "WhenOpened": "2026-06-01T16:12:46.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T13:27:46.093Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 11,
+              "Title": "Role.cs",
+              "DocumentMoniker": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\Role.cs",
+              "RelativeDocumentMoniker": "Role.cs",
+              "ToolTip": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\Role.cs",
+              "RelativeToolTip": "Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T19:01:25.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "OrderEditWindow.xaml",
               "DocumentMoniker": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\OrderEditWindow.xaml",
               "RelativeDocumentMoniker": "OrderEditWindow.xaml",
@@ -136,7 +215,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 18,
               "Title": "App.xaml",
               "DocumentMoniker": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\App.xaml",
               "RelativeDocumentMoniker": "App.xaml",
@@ -148,7 +227,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 6,
               "Title": "ProductEditWindow.xaml",
               "DocumentMoniker": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\ProductEditWindow.xaml",
               "RelativeDocumentMoniker": "ProductEditWindow.xaml",
@@ -160,7 +239,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 8,
               "Title": "OrderWindow.xaml",
               "DocumentMoniker": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\OrderWindow.xaml",
               "RelativeDocumentMoniker": "OrderWindow.xaml",
@@ -172,46 +251,46 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "OrderWindow.xaml.cs",
               "DocumentMoniker": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\OrderWindow.xaml.cs",
               "RelativeDocumentMoniker": "OrderWindow.xaml.cs",
               "ToolTip": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\OrderWindow.xaml.cs",
               "RelativeToolTip": "OrderWindow.xaml.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAACQAAABHAAAAAAAAAA==",
+              "ViewState": "AgIAACcAAAAAAAAAAAAIwDMAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-01T14:39:41.202Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "OrderEditWindow.xaml.cs",
               "DocumentMoniker": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\OrderEditWindow.xaml.cs",
               "RelativeDocumentMoniker": "OrderEditWindow.xaml.cs",
               "ToolTip": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\OrderEditWindow.xaml.cs",
               "RelativeToolTip": "OrderEditWindow.xaml.cs",
-              "ViewState": "AgIAADcAAAAAAAAAAAAQwDUAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwDUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-01T13:58:57.052Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 9,
               "Title": "ProductWindow.xaml.cs",
               "DocumentMoniker": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\ProductWindow.xaml.cs",
               "RelativeDocumentMoniker": "ProductWindow.xaml.cs",
               "ToolTip": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\ProductWindow.xaml.cs",
               "RelativeToolTip": "ProductWindow.xaml.cs",
-              "ViewState": "AgIAAFEAAAAAAAAAAAAkwF8AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAowFwAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-01T13:47:50.773Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 15,
               "Title": "ProductEditWindow.xaml.cs",
               "DocumentMoniker": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\ProductEditWindow.xaml.cs",
               "RelativeDocumentMoniker": "ProductEditWindow.xaml.cs",
@@ -219,25 +298,11 @@
               "RelativeToolTip": "ProductEditWindow.xaml.cs",
               "ViewState": "AgIAAFEAAAAAAAAAAADwv0IAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T13:41:51.557Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-01T13:41:51.557Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
-              "ToolTip": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\MainWindow.xaml.cs",
-              "RelativeToolTip": "MainWindow.xaml.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAACsAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T13:27:46.093Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 1,
               "Title": "User8Context.cs",
               "DocumentMoniker": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\User8Context.cs",
               "RelativeDocumentMoniker": "User8Context.cs",
@@ -250,13 +315,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "DbControl.cs",
               "DocumentMoniker": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\DbControl.cs",
               "RelativeDocumentMoniker": "DbControl.cs",
               "ToolTip": "D:\\projects\\college_new\\demo_exam\\user_8\\user_8\\DbControl.cs",
               "RelativeToolTip": "DbControl.cs",
-              "ViewState": "AgIAABwAAAAAAAAAAAAQwCQAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAACwAAAAAAAAAAAAkwDEAAAA5AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-01T11:53:14.988Z",
               "EditorCaption": ""
